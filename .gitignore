@@ -1,0 +1,18 @@
+# raw data
+data/*.csv
+data/*.zip
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+
+# models / artifacts
+*.pt
+*.pkl
+*.h5
+
+# OS junk
+.DS_Store
+Thumbs.db
